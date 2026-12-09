@@ -1,24 +1,7 @@
 {
-  "status": "disabled",
-  "message": "LMAO",
+  "status": "active",
+  "message": "Testing",
   "valid_keys": {
-    "BOULIZTRIAL": {"duration": 1500},
-    "BOULIZ-3DAYS-OKA5T-OL34F": {"duration": 259200,"max_uses": 1},
-    "BOULIZ-3DAYS-PSR54-NAL2K": {"duration": 259200,"max_uses": 1},
-    "BOULIZ-3DAYS-NKOA2-NZD5Q": {"duration": 259200,"max_uses": 1},
-    "BOULIZ-7DAYS-HIK14-3DA2K": {"duration": 604800,"max_uses": 1},
-    "BOULIZ-7DAYS-PSF42-G312K": {"duration": 604800,"max_uses": 1},
-    "BOULIZ-7DAYS-PMJY5-NS2YK": {"duration": 604800,"max_uses": 1},
-    "BOULIZ-30DAYS-LS8RA-MVU01": {"duration": 2592000,"max_uses": 1},
-    "BOULIZ-30DAYS-DQR3E-LMAO2": {"duration": 2592000,"max_uses": 1},
-    "BOULIZ-30DAYS-NDJE1-SJA23": {"duration": 2592000,"max_uses": 1},
-    "BOULIZ-LIFETIME-SJS31-JGNR1": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-MNAOP-SNEIQ": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-ZADOE-S2E1A": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-MRTDA-NSA2K": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-9KAO2-8DKQA": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-3JSKA-4JNSA": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-6SKAK-JISKA": {"duration": 62208000,"max_uses": 1},
-    "BOULIZ-LIFETIME-SIE21-BDALA": {"duration": 62208000,"max_uses": 1}
+    "BOLIZ": {"duration": 1500}
   }
 }
