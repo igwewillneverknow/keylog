@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "disabled",
   "message": "Testing",
   "valid_keys": {
     "BOLIZ": {"duration": 1440}
