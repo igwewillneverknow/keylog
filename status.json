@@ -6,14 +6,14 @@
     "MS-BOULIZ-SNMAL-OP1AS": {"duration": 259200,"max_uses": 1},
     "MS-BOULIZ-NJA1L-LPAM2": {"duration": 259200,"max_uses": 1},
     "MS-BOULIZ-LPAO2-GUJYQ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ-LJUI1-9JIW3": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ-7UJNC-O09JQ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ-LKIOP-HNAE2": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ-89651-NJU32": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ": {"duration": 259200,"max_uses": 1}
+    "MS-BOULIZ-LJUI1-9JIW3": {"duration": 604800,"max_uses": 1},
+    "MS-BOULIZ-7UJNC-O09JQ": {"duration": 604800,"max_uses": 1},
+    "MS-BOULIZ-LKIOP-HNAE2": {"duration": 604800,"max_uses": 1},
+    "MS-BOULIZ-89651-NJU32": {"duration": 2592000,"max_uses": 1},
+    "MS-BOULIZ-JNI9A-0765F": {"duration": 2592000,"max_uses": 1},
+    "MS-BOULIZ-BHU8AOIQKAS": {"duration": 2592000,"max_uses": 1},
+    "MS-BOULIZ-LIFETIME-KANUD0QSJ231": {"duration": 62208000,"max_uses": 1},
+    "MS-BOULIZ-LIFETIME-092JAJSWJIWO": {"duration": 62208000,"max_uses": 1},
+    "MS-BOULIZ-LIFETIME-KAOE201EJW0A": {"duration": 62208000,"max_uses": 1}
   }
 }
