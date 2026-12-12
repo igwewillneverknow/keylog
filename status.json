@@ -2,7 +2,7 @@
   "status": "active",
   "message": "VERSION ALPHA",
   "valid_keys": {
-    "NMA": {"duration": 1900},
+    "BOULIZ-FREE": {"duration": 480},
     "MS-BOULIZ-STUIO-0OAK2": {"duration": 259200,"max_uses": 1},
     "MS-BOULIZ-NJA1L-LPAM2": {"duration": 259200,"max_uses": 1},
     "MS-BOULIZ-LPAO2-GUJYQ": {"duration": 259200,"max_uses": 1},
