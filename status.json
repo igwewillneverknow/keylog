@@ -2,6 +2,14 @@
   "status": "disabled",
   "message": "Testing",
   "valid_keys": {
-    "BOLIZ": {"duration": 1440}
+    "BOL": {"duration": 1900},
+    "MS-BOULIZ-SNMAL-OP1AS": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-NJA1L-LPAM2": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-LPAO2-GUJYQ": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-LJUI1-9JIW3": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-7UJNC-O09JQ": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-LKIOP-HNAE2": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-89651-NJU32": {"duration": 259200,"max_uses": 1},
+    "MS-BOULIZ-KOPAW-IJ542": {"duration": 259200,"max_uses": 1}
   }
 }
