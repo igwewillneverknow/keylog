@@ -1,6 +1,6 @@
 {
-  "status": "disabled",
-  "message": "Testing",
+  "status": "active",
+  "message": "VERSION ALPHA",
   "valid_keys": {
     "BOL": {"duration": 1900},
     "MS-BOULIZ-SNMAL-OP1AS": {"duration": 259200,"max_uses": 1},
