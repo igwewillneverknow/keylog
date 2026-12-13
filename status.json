@@ -1,6 +1,6 @@
 {
-  "status": "active",
-  "message": "VERSION ALPHA",
+  "status": "disabled",
+  "message": "FIXING BUGS, MAKE SURE TO WAIT FOR AN UPDATE TELEGRAM CHANNEL @BOULIZCLOUDD",
   "valid_keys": {
     "BOULIZ-FREE": {"duration": 480},
     "MS-BOULIZ-STUIO-0OAK2": {"duration": 259200,"max_uses": 1},
