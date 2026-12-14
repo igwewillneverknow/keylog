@@ -1,20 +1,7 @@
 {
-  "status": "active",
-  "message": "Bug Fixed @Bouliizz",
+  "status": "disabled",
+  "message": "New Update Check Out at @Boulizcloudd on telegram",
   "valid_keys": {
-    "BLFN-FREE": {"duration": 480},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "BLFN-": {"duration": 259200,"max_uses": 1},
-    "MS-BOULIZ-LIFETIME-KAKDOADK0210A": {"duration": 62208000,"max_uses": 1}
+    "BLFN-FREE": {"duration": 480}
   }
 }
