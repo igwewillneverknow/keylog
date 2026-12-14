@@ -4,6 +4,7 @@
   "valid_keys": {
     "BLFN-FREE": {"duration": 480},
     "1DAY-BOULIZ": {"duration": 480},
-    "BLFN-3DAYS-JNKOLA-129KAA": {"duration": 259200,"max_uses": 1}
+    "BLFN-3DAYS-JNKOLA-129KAA": {"duration": 259200,"max_uses": 1},
+    "BOULIZ-KEY-AUTH-2007-NIMO": {"duration": 999999999999999999}
   }
 }
