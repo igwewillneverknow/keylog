@@ -1,7 +1,7 @@
 {
-  "status": "disabled",
+  "status": "active",
   "message": "Lmao",
   "valid_keys": {
-    "BLFN-FREE": {"duration": 480}
+    "BLFNFREE": {"duration": 480}
   }
 }
